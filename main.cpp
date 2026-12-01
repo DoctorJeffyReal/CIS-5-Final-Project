@@ -1,9 +1,18 @@
-// CIS 5 Week 15
-// No new program. Keep building the Week 14 capstone.
-// Starters: RCCD-SW/CIS-5-Week-14-Lab and RCCD-SW/CIS-5-Week-14-Homework.
+// CIS 5 Final Project
+// Programming Concepts and Methodology I
+// Moreno Valley College, Fall 2026
+// Student name:
+//
+// Write your program in this file. Your program must use variables,
+// if/else, a loop, functions, at least one array, a pointer, a
+// reference, std::string, a struct, iostream, iomanip (including setw),
+// and one additional library from Week 15: fstream, cctype, or rand.
+// Classes, the vector container, and images are not allowed.
 
 #include <iostream>
+#include <string>
+
 int main() {
-  std::cout << "Week 15 is still the Week 14 capstone. Demo day is week 16.\n";
+  std::cout << "CIS 5 Final Project\n";
   return 0;
 }
