@@ -88,14 +88,14 @@ Submit two links in the Canvas Week 16 assignment titled **Final**: the URL of y
 
 ## Grading
 
-The final is worth 100 points: 50 points for the code and 50 points for the video.
+The final is worth 300 points: 150 points for the code and 150 points for the video.
 
 | Criterion | Points |
 |-----------|-------:|
-| Code that meets the requirements | 50 |
-| Video explanation | 50 |
+| Code that meets the requirements | 150 |
+| Video explanation | 150 |
 
-A missing program, video, or repository earns a score of 0. A video with no audio is capped at 20 of the 50 video points. Late work loses 10 percent per day.
+A missing program, video, or repository earns a score of 0. A video with no audio is capped at 60 of the 150 video points. Late work loses 10 percent per day.
 
 ## Academic Integrity
 
