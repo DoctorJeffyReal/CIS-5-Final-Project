@@ -1,7 +1,7 @@
 // CIS 5 Final Project
 // Programming Concepts and Methodology I
 // Moreno Valley College, Fall 2026
-// Student name:
+// Student name: Jesus
 //
 // Write your program in this file. Your program must use variables,
 // if/else, a loop, functions, at least one array, a pointer, a
