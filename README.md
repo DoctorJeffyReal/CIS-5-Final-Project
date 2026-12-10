@@ -70,7 +70,20 @@ Cy         64.2
 Wrote report.txt
 ```
 
-Example write-up:
+Example write-up: This Program is a Menu based shopping list, that you can add items and quantity and price, You can save items and remove items and save it to shopping.list.ext, The menu used a pointer and reference,std::string and setw to form the menu table.
+
+1. Add item
+2. View list
+3. Remove item
+4. Save list
+5. Exit 
+
+ Item                  Quantity  Unit Price        Total
+1    Soda                         3        1.50          4.50
+2    Bread                        1        5.99          5.99
+3    Chips                        4        2.50         10.00
+
+Grand Total: $20.49
 
 ```
 This program reads three names and scores, prints a table that lines up, and writes the same table to a file. setw and left/right set the columns. A struct holds each row. A pointer is used to update a count. I used getline so a name can have a space.
